@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ecco EV Shere – Any Charger, Anywhere</title>
+  <meta name="description" content="Ecco EV Shere is a UK-based peer-to-peer EV charging marketplace. Drivers reserve private chargers; hosts earn from underused charging time. Secure, cashless payments.">
+  <style>
+    :root { --brand:#0066cc; --accent:#25D366; --ink:#333; --muted:#777; --line:#e6eef3; --bg:#ffffff; }
+    *{box-sizing:border-box;}
+    body{ margin:0; padding:0; font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif; background:var(--bg); color:var(--ink); display:flex; flex-direction:column; min-height:100vh; }
+    main{ width:100%; max-width:1100px; margin:0 auto; padding:24px 16px; }
+    header.brandbar{ background:#f0f7ff; border-bottom:1px solid var(--line); padding:16px 0; text-align:center; }
+    .logo{ width:150px; height:auto; filter: drop-shadow(0 0 1px rgba(0,0,0,.15)); }
+    h1{ font-size:2.5rem; margin:20px 0 10px; color:var(--brand); }
+    p.lead{ font-size:1.2rem; margin:10px auto 18px; max-width:680px; }
+    .cta-button{ display:inline-block; margin-top:14px; padding:14px 28px; background:var(--accent); color:#fff; font-size:1.1rem; border:none; border-radius:8px; text-decoration:none; transition:filter .2s; }
+    .cta-button:hover{ filter:brightness(.95); }
+    .panel{ margin:28px auto; padding:18px; border:1px solid var(--line); border-radius:14px; text-align:left; max-width:980px; background:#fff; }
+    .panel h3{ margin:0 0 8px; color:var(--ink); }
+    .panel p.lead{ color:var(--muted); margin-top:0; }
+    .img-grid{ display:grid; grid-template-columns:1fr; gap:18px; margin-top:12px; }
+    figure{ margin:0; }
+    .card-img{ width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:12px; }
+    figcaption{ font-size:12px; color:var(--muted); margin-top:6px; text-align:center; }
+    .cta-row{ display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:14px; }
+    .btn{ display:inline-block; padding:12px 16px; border-radius:10px; text-decoration:none; font-weight:600; border:2px solid var(--brand); }
+    .btn.primary{ background:var(--brand); color:#fff; }
+    .btn.secondary{ color:var(--brand); background:#fff; }
+    .btn:hover{ filter:brightness(.96); }
+    footer{ margin-top:28px; padding:18px; background:#f7f9fc; color:#4a5b6a; font-size:.95rem; border-top:1px solid var(--line); }
+    .footer-links a{ color:#2b6cb0; text-decoration:underline; margin:0 8px; }
+    .legal{ font-size:12px; color:#5b6b7a; margin-top:8px; }
+    .copy{ font-size:12px; color:#8aa1b2; margin-top:6px; }
+    @media (min-width:760px){ .img-grid{ grid-template-columns:repeat(3,1fr); } }
+    @media (max-width:600px){ h1{ font-size:2rem; } p.lead{ font-size:1rem; } .cta-button{ padding:12px 20px; font-size:1rem; } }
+  </style>
+</head>
+<body>
+  <header class="brandbar">
+    <img src="/assets/logo.png" alt="Ecco EV Shere Logo" class="logo"/>
+  </header>
+
+  <main>
+    <h1>Welcome to Ecco EV Shere</h1>
+    <p class="lead">The community-powered EV charger sharing platform.<br/>Any charger. Anywhere.</p>
+
+    <a class="cta-button" href="https://wa.me/447440576860?text=Hello%20Ecco%20EV%20Shere%2C%20I%27m%20interested%20in%20charging%20%28driver%29%20or%20listing%20my%20charger%20%28host%29." target="_blank" rel="noopener">Connect via WhatsApp</a>
+
+    <section class="panel" id="pricing-guides">
+      <h3>Pricing & Quick Guides</h3>
+      <p class="lead">Clear, simple prices and two 10-second guides to get started.</p>
+      <div class="img-grid">
+        <figure>
+          <img class="card-img" src="/assets/price-chart.png" alt="EV Charging Price Chart">
+          <figcaption>EV Charging Price Guide (UK Launch 2025)</figcaption>
+        </figure>
+        <figure>
+          <img class="card-img" src="/assets/host-quick-guide.png" alt="Host Quick Guide">
+          <figcaption>Host Quick Guide — Earn with Your Charger</figcaption>
+        </figure>
+        <figure>
+          <img class="card-img" src="/assets/driver-quick-guide.png" alt="Driver Quick Guide">
+          <figcaption>Driver Quick Guide — Charge in 3 Steps</figcaption>
+        </figure>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="https://wa.me/447440576860?text=Hello%20Ecco%20EV%20Shere%2C%20I%20want%20to%20get%20started%20as%20a%20HOST" target="_blank" rel="noopener">Become a Host</a>
+        <a class="btn secondary" href="https://wa.me/447440576860?text=Hello%20Ecco%20EV%20Shere%2C%20I%20want%20to%20BOOK%20a%20charge%20as%20a%20DRIVER" target="_blank" rel="noopener">Book a Charge</a>
+      </div>
+      <p style="text-align:center;margin-top:10px">
+        <a href="/assets/price-chart.png" target="_blank" rel="noopener">Open Price Chart</a> ·
+        <a href="/assets/host-quick-guide.png" target="_blank" rel="noopener">Open Host Guide</a> ·
+        <a href="/assets/driver-quick-guide.png" target="_blank" rel="noopener">Open Driver Guide</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="/policies/privacy.html">Privacy Policy</a> |
+      <a href="/policies/terms.html">Terms &amp; Conditions</a> |
+      <a href="/policies/refund.html">Refund &amp; Cancellation Policy</a> |
+      <a href="/docs/stripe-checklist.html" target="_blank" rel="noopener">Stripe Compliance Checklist (HTML)</a>
+    </div>
+    <div class="legal">
+      Company No: 16637483 &nbsp;|&nbsp; ICO Reg: Z-B958370 &nbsp;|&nbsp; Registered Office: 71–75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ
+    </div>
+    <div class="copy">&copy; 2025 Ecco EV Shere Ltd. All rights reserved.</div>
+  </footer>
+</body>
+</html>
