@@ -1,0 +1,45 @@
+
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Stripe Compliance Checklist – Ecco EV Shere Ltd</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#0b2333;background:#ffffff}
+header{padding:24px 16px;display:flex;gap:12px;align-items:center;border-bottom:1px solid #e6eef3;background:#f0f7ff}
+header img{height:48px}
+header .brand{font-weight:700}
+main{max-width:900px;margin:20px auto;padding:0 16px}
+h1{font-size:26px;margin:8px 0 12px;text-align:center}
+h2{font-size:18px;margin:16px 0 8px}
+.meta{color:#4b6b7a;font-size:14px;margin:0 0 16px;text-align:center}
+p,li{line-height:1.55}
+footer{margin:24px 0 40px;color:#4b6b7a;text-align:center;font-size:12px}
+</style></head>
+<body>
+<header><img src="/assets/logo.png" alt="logo"/><div class="brand">Ecco EV Shere — Any Charger. Anywhere.</div></header>
+<main>
+<h1>Stripe Compliance Checklist</h1>
+<p class="meta"><strong>Company No:</strong> 16637483 &nbsp;|&nbsp; <strong>ICO:</strong> Z-B958370 &nbsp;|&nbsp; <strong>Effective:</strong> 05th September 2025</p>
+
+<h2>1. Data Handling</h2>
+<p>We collect name, email, location/postcode, charger details (for hosts), and booking details (for drivers). WhatsApp is our first-line communication method, supported by email for Stripe receipts, confirmations, and notices. All card data is processed by Stripe; we do not store card details.</p>
+
+<h2>2. User Types</h2>
+<p>Drivers (buyers) pay for sessions; Hosts (sellers) provide their own chargers and remain responsible for hardware safety and legal permissions. Ecco EV Shere acts as the marketplace facilitator (booking, payment, support).</p>
+
+<h2>3. Dispute Handling</h2>
+<p>Ecco EV Shere is a neutral mediator. Drivers report failed sessions; Hosts report no-shows/misuse. We resolve disputes case-by-case under our published policies.</p>
+
+<h2>4. Refund Logic</h2>
+<ul>
+  <li><strong>No session completed:</strong> Driver refunded.</li>
+  <li><strong>Driver cancellation:</strong> &gt;24h – full refund (less Stripe fees if applicable); &lt;24h/no-show – no refund.</li>
+  <li><strong>Host cancellation:</strong> Driver fully refunded; repeated host cancellations may trigger penalties/removal.</li>
+</ul>
+
+<h2>5. Age Restriction</h2>
+<p>18+ only for both hosts and drivers (contracts, payments, liability).</p>
+</main>
+<footer>
+Registered Office: 71–75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ · support@eccoevshere.com · WhatsApp +44 7440 576860
+</footer>
+</body></html>
