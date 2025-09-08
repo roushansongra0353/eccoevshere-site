@@ -1,0 +1,26 @@
+
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Terms & Conditions – Ecco EV Shere Ltd</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#0b2333;background:#ffffff}
+header{padding:24px 16px;display:flex;gap:12px;align-items:center;border-bottom:1px solid #e6eef3}
+header img{height:48px}
+header .brand{font-weight:700}
+main{max-width:900px;margin:20px auto;padding:0 16px}
+h1{font-size:28px;margin:8px 0 12px}
+.meta{color:#4b6b7a;font-size:14px;margin:0 0 16px}
+</style></head>
+<body>
+<header><img src="/assets/logo.png" alt="logo"/><div class="brand">Ecco EV Shere</div></header>
+<main>
+<h1>Terms &amp; Conditions</h1>
+<p class="meta"><strong>Effective Date:</strong> 05th September 2025 &nbsp;|&nbsp; <strong>Company No:</strong> 16637483</p>
+<p><strong>Our role.</strong> Marketplace facilitator; we do not own or operate chargers. We provide booking, payment, and support tooling.</p>
+<p><strong>Drivers.</strong> Provide accurate details; follow host access rules; pay fees via Stripe; use chargers safely.</p>
+<p><strong>Hosts.</strong> Accurate listings and availability; maintain charger safety; provide access as described; report issues promptly.</p>
+<p><strong>Fees & payments.</strong> Drivers pay via Stripe; we retain a 15% service fee; hosts receive payouts net of fees; refunds per Refund Policy.</p>
+<p><strong>Liability.</strong> No liability for charger faults/outages/misuse. Liability limited to the value of our service fee.</p>
+<p><strong>Disputes & law.</strong> Contact support first; we may mediate. Governing law: England & Wales.</p>
+</main>
+</body></html>

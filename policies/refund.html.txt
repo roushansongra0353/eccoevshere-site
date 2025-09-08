@@ -1,0 +1,25 @@
+
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Refund & Cancellation Policy – Ecco EV Shere Ltd</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#0b2333;background:#ffffff}
+header{padding:24px 16px;display:flex;gap:12px;align-items:center;border-bottom:1px solid #e6eef3}
+header img{height:48px}
+header .brand{font-weight:700}
+main{max-width:900px;margin:20px auto;padding:0 16px}
+h1{font-size:28px;margin:8px 0 12px}
+.meta{color:#4b6b7a;font-size:14px;margin:0 0 16px}
+</style></head>
+<body>
+<header><img src="/assets/logo.png" alt="logo"/><div class="brand">Ecco EV Shere</div></header>
+<main>
+<h1>Refund &amp; Cancellation Policy</h1>
+<p class="meta"><strong>Effective Date:</strong> 05th September 2025 &nbsp;|&nbsp; <strong>Company No:</strong> 16637483</p>
+<p><strong>Driver cancellations.</strong> More than 24h before: full refund (less Stripe fees if applicable). Within 24h: no refund. No-show: no refund.</p>
+<p><strong>Host cancellations.</strong> Drivers receive a full refund; repeated cancellations may lead to removal.</p>
+<p><strong>Interruptions.</strong> Full refund if charger fault/power outage/host unavailability prevents session; rebooking credit may be offered.</p>
+<p><strong>Processing.</strong> Refunds via Stripe to the original payment method; typically 5–10 business days.</p>
+<p><strong>Contact.</strong> support@eccoevshere.com · WhatsApp +44 7440 576860</p>
+</main>
+</body></html>

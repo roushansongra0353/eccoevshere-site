@@ -1,0 +1,27 @@
+
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Privacy Policy – Ecco EV Shere Ltd</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#0b2333;background:#ffffff}
+header{padding:24px 16px;display:flex;gap:12px;align-items:center;border-bottom:1px solid #e6eef3}
+header img{height:48px}
+header .brand{font-weight:700}
+main{max-width:900px;margin:20px auto;padding:0 16px}
+h1{font-size:28px;margin:8px 0 12px}
+.meta{color:#4b6b7a;font-size:14px;margin:0 0 16px}
+</style></head>
+<body>
+<header><img src="/assets/logo.png" alt="logo"/><div class="brand">Ecco EV Shere</div></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>Effective Date:</strong> 05th September 2025 &nbsp;|&nbsp; <strong>ICO:</strong> Z-B958370 &nbsp;|&nbsp; <strong>Company No:</strong> 16637483</p>
+<p><strong>Who we are.</strong> Ecco EV Shere Ltd operates a UK peer-to-peer marketplace connecting EV drivers with private hosts.</p>
+<p><strong>Data we process.</strong> Contact details, booking details, communications, and payments (processed by Stripe; we do not store card data).</p>
+<p><strong>Why we process.</strong> To provide bookings and support, send confirmations/reminders, improve services, and meet legal obligations.</p>
+<p><strong>Legal bases.</strong> Contract, consent, legitimate interests, and legal obligation.</p>
+<p><strong>Sharing.</strong> With hosts/drivers for bookings, with Stripe for payments, and service providers under contract. We do not sell data.</p>
+<p><strong>Retention.</strong> Transactions 6 years; comms up to 2 years; marketing preferences until opt-out.</p>
+<p><strong>Your rights.</strong> Access, rectification, erasure, restriction, objection, portability, and consent withdrawal. Contact: support@eccoevshere.com.</p>
+</main>
+</body></html>
